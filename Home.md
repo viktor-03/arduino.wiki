@@ -6,3 +6,6 @@ Gagnapinni 13 er sérstakur vegna þess að er tengdur við L LEDið. Þú getur
 
 spurning 3
 Analog tölvur eru tilbúnar við að taka á við stöðugt mismunandi inntak fyrir flókin fyrirbæri eins og spennubreytingar og hitasveiflur. Og Digital tölvur eru notuð til að tákna gögn sem röð afmarkaðra gilda
+
+spurning 4
+Pulse Width Modulation eða PWM er tækni fyrir að stjórna rafmagni við notum það líka til að stjórna stirk á öllum ledonum
